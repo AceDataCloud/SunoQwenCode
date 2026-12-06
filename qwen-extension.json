@@ -1,6 +1,6 @@
 {
   "name": "suno-by-ace-data-cloud",
-  "version": "0.1.0-rc.4",
+  "version": "0.1.0-rc.5",
   "displayName": "Suno",
   "description": "Generate Suno music and retrieve completed audio through Ace Data Cloud.",
   "contextFileName": "QWEN.md",
