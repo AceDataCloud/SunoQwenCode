@@ -46,9 +46,7 @@ The installer records the selected backend in `.qwen-extension-settings.json`; n
 
 ![Copy API Key or open Manage Keys](_assets/tutorial/get-api-key-en.png)
 
-![Create a separate integration key](_assets/tutorial/create-api-key-en.png)
-
-These are real Ace application-page screenshots from the SunoDify onboarding source, pinned 2026-10-07; copied 2026-10-18. Keys are redacted. General application controls are shared; your account and entitlements differ.
+This is a real Ace application-page screenshot from the SunoDify onboarding source, pinned 2026-10-07; copied 2026-10-18. Keys are redacted. General application controls are shared; your account and entitlements differ.
 
 ## 3. Paste into Qwen's sensitive extension setting
 

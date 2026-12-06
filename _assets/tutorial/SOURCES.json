@@ -9,13 +9,6 @@
       "limits": "Shared General application UI; redacted credentials, not Qwen installation proof."
     },
     {
-      "file": "create-api-key-en.png",
-      "source_url": "https://raw.githubusercontent.com/AceDataCloud/SunoDify/8d3d03570e73324220f111f7fe343da0792a8071/_assets/tutorial/create-api-key-en.png",
-      "type": "real_screenshot",
-      "date": "2026-10-07 source pin",
-      "limits": "Shared General application UI; redacted credentials, not Qwen installation proof."
-    },
-    {
       "file": "qwen-provider-preview.png",
       "type": "official_screenshot_edit",
       "date": "2026-10-17 edit; screenshot version0.18.2 capture date unknown",
