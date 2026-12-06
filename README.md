@@ -4,7 +4,7 @@
 
 Generate Suno music and retrieve completed audio through Ace Data Cloud. A native Qwen extension with one service, its own credential prompt, and the existing hosted MCP implementation. No copied generation backend. Independently install/uninstall this service; the [Ace source catalog](https://github.com/AceDataCloud/AceDataCloudQwenCode) is optional.
 
-**Source prerelease `0.1.0-rc.3`.** This is an independently installable source release, not an official Qwen listing or an authenticated-media general-availability release. The runtime prerequisite below remains unresolved in the official CLI.
+**Source prerelease `0.1.0-rc.4`.** This is an independently installable source release, not an official Qwen listing or an authenticated-media general-availability release. The runtime prerequisite below remains unresolved in the official CLI.
 
 **Current runtime blocker (2026-10-18):** Qwen Code 0.25.2 installs and securely stores the sensitive setting, but its MCP loader does not read that stored value into HTTP Header references. See [upstream bug #14532](https://github.com/QwenLM/qwen-code/issues/14532). Do not treat install/Connected as authenticated use; this candidate is not ready for a real media request until the upstream fix is verified/released. No plaintext-Token workaround or paid retry is recommended.
 
@@ -18,7 +18,7 @@ Qwen Code0.25.2 and Node22 were tested for installation; real authenticated use 
 qwen extensions install AceDataCloud/SunoQwenCode
 ```
 
-To pin this source prerelease, use `qwen extensions install AceDataCloud/SunoQwenCode --ref v0.1.0-rc.3`. GitHub release notes and the tag identify the exact source commit. Inspect the source and installation summary before confirming the local extension installation. This does not register an Ace LLM provider.
+To pin this source prerelease, use `qwen extensions install AceDataCloud/SunoQwenCode --ref v0.1.0-rc.4`. GitHub release notes and the tag identify the exact source commit. Inspect the source and installation summary before confirming the local extension installation. This does not register an Ace LLM provider.
 
 To discover by brand, add the public [Ace Qwen catalog](https://github.com/AceDataCloud/AceDataCloudQwenCode) using the source URL in its README, then open `/extensions manage` → **Discover** and search **Suno**. A user-added source is not a default Qwen marketplace listing.
 
@@ -26,13 +26,13 @@ To discover by brand, add the public [Ace Qwen catalog](https://github.com/AceDa
 
 **Wait for an official Qwen release containing [fix #14544](https://github.com/QwenLM/qwen-code/pull/14544) before using this extension with a real Token.** Qwen0.25.2 is the installation baseline, not a fixed authenticated-runtime version. No fixed release version has been verified yet.
 
-The [current-head verification](https://github.com/AceDataCloud/qwen-code/actions/runs/39142135018) built exact upstream candidate `77b2196` and exercised saved settings through Qwen's real MCP transport to localhost, without forcing a backend. macOS/Windows each passed 26 checks; Linux passed 25 with its normal encrypted-file backend. These are candidate checks, not an official released fix:
+The [historical verification](https://github.com/AceDataCloud/qwen-code/actions/runs/39142135018) built exact upstream candidate `77b2196` and exercised saved settings through Qwen's real MCP transport to localhost, without forcing a backend. macOS/Windows each passed 26 checks; Linux passed 25 with its normal encrypted-file backend. These are candidate checks, not an official released fix:
 
 | Environment | Selected backend | Evidence |
 |---|---|---|
 | Windows Server2022 x64, Node22.23.3 | System credential store (`keychain` through keytar) | 26 checks PASS, including stored Token → extension Header → localhost initialize. This covers the hosted runner session, not every user's permission or lock state. |
 | Linux x64, Node22.23.3 | Qwen's normal `encrypted_file` fallback | 25 checks PASS. The runner's system Secret Service was unavailable; this does not validate Linux Keychain. |
-| macOS arm64, Node22.23.3 | Real system Keychain; follow-up 26 checks PASS | The original matrix failed at a workspace path alias. [Focused fix verification](https://github.com/AceDataCloud/qwen-code/actions/runs/39120588598) passes user/workspace/untrusted Header handshakes after canonical path identity. Current fix candidate is head77b2196; it remains unreleased. The old matrix failure stays recorded. |
+| macOS arm64, Node22.23.3 | Real system Keychain; follow-up 26 checks PASS | The original matrix failed at a workspace path alias. [Focused fix verification](https://github.com/AceDataCloud/qwen-code/actions/runs/39120588598) passes user/workspace/untrusted Header handshakes after canonical path identity. That candidate was not an official release; see the linked PR for the current head. The old matrix failure stays recorded. |
 
 These additional Windows/Linux checks build core and use its real storage/manager/transport; they do not replace a full Windows/Linux interactive CLI test or prove a released fix. Existing macOS source-built CLI checks remain separately recorded.
 
