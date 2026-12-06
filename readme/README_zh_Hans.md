@@ -42,8 +42,6 @@ qwen extensions install AceDataCloud/SunoQwenCode
 
 核对本服务权限、当前价格、余额、有效期和用量限制；若限制 Allowed APIs，需要包含选定操作用到的 `/suno/audios`, `/suno/tasks`。按需限制，不能把任务查询权限当成生成权限。只复制原始 Token，不含 Bearer 或引号；`platform-...` 管理 Token 不可替代。
 
-![创建独立 Key](../_assets/tutorial/create-api-key-en.png)
-
 以上为共用 Ace 应用页真实截图，来自 2026-10-07 固定 SunoDify 教程，2026-10-18 复用；Key 已遮盖，不代表你的账户权益。
 
 ## 3. 粘贴到本扩展的敏感设置
