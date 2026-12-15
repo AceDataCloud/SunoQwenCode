@@ -10,6 +10,8 @@
 
 [English](../README.md) · [注册/登录与应用列表](https://platform.acedata.cloud/console/applications?utm_source=github&utm_medium=referral&utm_campaign=evergreen&utm_content=sunoqwencode_readme_signup) · [当前价格](https://platform.acedata.cloud/models?utm_source=github&utm_medium=referral&utm_campaign=evergreen&utm_content=sunoqwencode_readme_pricing)
 
+在 `suno_generate_music` 的 `model` 参数中传入 `chirp-v6.1` 或 `chirp-v6.1-wild`。通过 `suno_list_models` 可查看当前型号。
+
 ## 1. 通过 Qwen 原生扩展命令安装
 
 ```bash
