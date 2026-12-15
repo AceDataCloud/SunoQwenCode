@@ -10,6 +10,8 @@ Generate Suno music and retrieve completed audio through Ace Data Cloud. A nativ
 
 [简体中文](readme/README_zh_Hans.md) · [Register / sign in](https://platform.acedata.cloud/console/applications?utm_source=github&utm_medium=referral&utm_campaign=evergreen&utm_content=sunoqwencode_readme_signup) · [API and current pricing](https://platform.acedata.cloud/models?utm_source=github&utm_medium=referral&utm_campaign=evergreen&utm_content=sunoqwencode_readme_pricing)
 
+Pass `chirp-v6.1` or `chirp-v6.1-wild` as `model` to `suno_generate_music`. Use `suno_list_models` to inspect the available models.
+
 ## 1. Install using Qwen's extension installer
 
 Qwen Code0.25.2 and Node22 were tested for installation; real authenticated use still requires the fixed release described below. For installation and review, use the normal Git repository command:
